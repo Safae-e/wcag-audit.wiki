@@ -30,3 +30,14 @@ Linktekst (en alternatieve tekst voor afbeeldingen, wanneer gebruikt als links) 
 -Image elements hebben [alt] attributes.
 
 -Document heeft een <title> element.
+
+
+
+**Handmatige tests**
+
+Keyboard test
+
+- Ik heb de website doorzocht met de tab en de volgorde van de elementen volgen de DOM-volgorde.
+
+-
+
